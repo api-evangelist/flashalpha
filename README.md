@@ -64,17 +64,63 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Flashalpha provides an Options Analytics API delivering real-time Greeks, exposure, and volatility surfaces for equities, ETFs, and CME futures. The platform offers REST endpoints and WebSocket streams, supporting over 1.8 million option contracts and multi‑Greek exposure calculations. It serves quantitative researchers, fund desks, and systematic traders worldwide, with free and paid tiers, detailed documentation, and interactive playgrounds for testing.
+Flashalpha provides a comprehensive Options Analytics platform that delivers real‑time Greek calculations, exposure metrics, and volatility surfaces across equities, ETFs, and CME futures. The service offers both RESTful HTTP endpoints and WebSocket streams, enabling high‑frequency data access for quantitative researchers, fund desks, and systematic trading firms. With a freemium tier and paid plans, users gain access to detailed documentation, interactive playgrounds, and robust support, facilitating sophisticated option‑pricing models and risk management workflows worldwide.
 
-**Areas:** Company · Finance · Options · Analytics
+**Areas:** Finance · Options · Analytics · Options Analytics · API · Greeks · Gamma Exposure · Volatility Surfaces · CME Futures · Quantitative Research · Institutional Trading
 
 ## Flashalpha on APIs.io
 
 Everything profiled for Flashalpha is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/flashalpha/](https://apis.io/providers/flashalpha/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (47)
 
-- [Flashalpha API](https://apis.io/apis/flashalpha/flashalpha-api/) — Options Analytics API
+- [Flashalpha Admin API](https://apis.io/apis/flashalpha/flashalpha-admin-api/) — The Admin API from Flashalpha, for admin.
+- [Flashalpha Admin Dashboard API](https://apis.io/apis/flashalpha/flashalpha-admindashboard-api/) — The AdminDashboard API from Flashalpha, for admindashboard.
+- [Flashalpha Affiliates API](https://apis.io/apis/flashalpha/flashalpha-affiliates-api/) — The Affiliates API from Flashalpha, for affiliates.
+- [Flashalpha Authorization API](https://apis.io/apis/flashalpha/flashalpha-authorization-api/) — The Authorization API from Flashalpha, for authorization.
+- [Flashalpha Authorization Server Metadata API](https://apis.io/apis/flashalpha/flashalpha-authorizationservermetadata-api/) — The AuthorizationServerMetadata API from Flashalpha, for authorizationservermetadata.
+- [Flashalpha Column Sets API](https://apis.io/apis/flashalpha/flashalpha-columnsets-api/) — The ColumnSets API from Flashalpha, for columnsets.
+- [Flashalpha Dashboard Column Sets API](https://apis.io/apis/flashalpha/flashalpha-dashboardcolumnsets-api/) — The DashboardColumnSets API from Flashalpha, for dashboardcolumnsets.
+- [Flashalpha Earnings API](https://apis.io/apis/flashalpha/flashalpha-earnings-api/) — Earnings calendar, implied moves, IV crush, VRP, dealer positioning and screening.
+- [Flashalpha Ev Simulation API](https://apis.io/apis/flashalpha/flashalpha-evsimulation-api/) — The EvSimulation API from Flashalpha, for evsimulation.
+- [Flashalpha Exposure API](https://apis.io/apis/flashalpha/flashalpha-exposure-api/) — Dealer positioning on settled open interest: GEX, DEX, VEX, CHEX, levels, summary, narrative, 0DTE, max pain.
+- [Flashalpha Filters API](https://apis.io/apis/flashalpha/flashalpha-filters-api/) — The Filters API from Flashalpha, for filters.
+- [Flashalpha Flow Analytics API](https://apis.io/apis/flashalpha/flashalpha-flow-analytics-api/) — Exposure on effective open interest (settled OI plus the intraday flow estimate) and scored unusual flow.
+- [Flashalpha Historical Ops API](https://apis.io/apis/flashalpha/flashalpha-historicalops-api/) — The HistoricalOps API from Flashalpha, for historicalops.
+- [Flashalpha Home API](https://apis.io/apis/flashalpha/flashalpha-home-api/) — The Home API from Flashalpha, for home.
+- [Flashalpha Login API](https://apis.io/apis/flashalpha/flashalpha-login-api/) — The Login API from Flashalpha, for login.
+- [Flashalpha Market Data API](https://apis.io/apis/flashalpha/flashalpha-market-data-api/) — Stock and option quotes, the volatility surface and the stock summary.
+- [Flashalpha Market Context API](https://apis.io/apis/flashalpha/flashalpha-marketcontext-api/) — The MarketContext API from Flashalpha, for marketcontext.
+- [Flashalpha Mc Simulation API](https://apis.io/apis/flashalpha/flashalpha-mcsimulation-api/) — The McSimulation API from Flashalpha, for mcsimulation.
+- [Flashalpha Onboarding API](https://apis.io/apis/flashalpha/flashalpha-onboarding-api/) — The Onboarding API from Flashalpha, for onboarding.
+- [Flashalpha Page State API](https://apis.io/apis/flashalpha/flashalpha-pagestate-api/) — The PageState API from Flashalpha, for pagestate.
+- [Flashalpha Portfolios API](https://apis.io/apis/flashalpha/flashalpha-portfolios-api/) — The Portfolios API from Flashalpha, for portfolios.
+- [Flashalpha Pricing API](https://apis.io/apis/flashalpha/flashalpha-pricing-api/) — Black-Scholes-Merton Greeks, the implied volatility solver and Kelly sizing.
+- [Flashalpha Product Events API](https://apis.io/apis/flashalpha/flashalpha-productevents-api/) — The ProductEvents API from Flashalpha, for productevents.
+- [Flashalpha Reference API](https://apis.io/apis/flashalpha/flashalpha-reference-api/) — Tickers, option chain metadata and symbol lists.
+- [Flashalpha Registration API](https://apis.io/apis/flashalpha/flashalpha-registration-api/) — The Registration API from Flashalpha, for registration.
+- [Flashalpha Scanner API](https://apis.io/apis/flashalpha/flashalpha-scanner-api/) — The Scanner API from Flashalpha, for scanner.
+- [Flashalpha Screener API](https://apis.io/apis/flashalpha/flashalpha-screener-api/) — Cross-sectional screening over the live universe.
+- [Flashalpha Screeners API](https://apis.io/apis/flashalpha/flashalpha-screeners-api/) — The Screeners API from Flashalpha, for screeners.
+- [Flashalpha Session API](https://apis.io/apis/flashalpha/flashalpha-session-api/) — The Session API from Flashalpha, for session.
+- [Flashalpha Signal R API](https://apis.io/apis/flashalpha/flashalpha-signalr-api/) — The SignalR API from Flashalpha, for signalr.
+- [Flashalpha Stocks API](https://apis.io/apis/flashalpha/flashalpha-stocks-api/) — The Stocks API from Flashalpha, for stocks.
+- [Flashalpha Strategies API](https://apis.io/apis/flashalpha/flashalpha-strategies-api/) — Decision-support signals that share one response envelope.
+- [Flashalpha Stripe API](https://apis.io/apis/flashalpha/flashalpha-stripe-api/) — The Stripe API from Flashalpha, for stripe.
+- [Flashalpha Stripe Test API](https://apis.io/apis/flashalpha/flashalpha-stripetest-api/) — The StripeTest API from Flashalpha, for stripetest.
+- [Flashalpha Structures API](https://apis.io/apis/flashalpha/flashalpha-structures-api/) — Multi-leg P&L and Greeks from legs you supply.
+- [Flashalpha Svi API](https://apis.io/apis/flashalpha/flashalpha-svi-api/) — The Svi API from Flashalpha, for svi.
+- [Flashalpha Telemetry API](https://apis.io/apis/flashalpha/flashalpha-telemetry-api/) — The Telemetry API from Flashalpha, for telemetry.
+- [Flashalpha Thread Packs API](https://apis.io/apis/flashalpha/flashalpha-threadpacks-api/) — The ThreadPacks API from Flashalpha, for threadpacks.
+- [Flashalpha Trade Flow API](https://apis.io/apis/flashalpha/flashalpha-trade-flow-api/) — Option and stock trade tape roll-ups. These responses use camelCase field names.
+- [Flashalpha Underlying API](https://apis.io/apis/flashalpha/flashalpha-underlying-api/) — The Underlying API from Flashalpha, for underlying.
+- [Flashalpha Users API](https://apis.io/apis/flashalpha/flashalpha-users-api/) — The Users API from Flashalpha, for users.
+- [Flashalpha Volatility API](https://apis.io/apis/flashalpha/flashalpha-volatility-api/) — Realized and implied volatility, skew, term structure, VRP, forecasts, dispersion and liquidity.
+- [Flashalpha Watchlist Data API](https://apis.io/apis/flashalpha/flashalpha-watchlistdata-api/) — The WatchlistData API from Flashalpha, for watchlistdata.
+- [Flashalpha Watchlists API](https://apis.io/apis/flashalpha/flashalpha-watchlists-api/) — The Watchlists API from Flashalpha, for watchlists.
+- [Flashalpha Winback API](https://apis.io/apis/flashalpha/flashalpha-winback-api/) — The Winback API from Flashalpha, for winback.
+- [Flashalpha Zero-DTE Flow API](https://apis.io/apis/flashalpha/flashalpha-zero-dte-flow-api/) — Intraday views of today's 0DTE positioning, hedge flow and per-strike flow.
+- [Flashalpha User Info API](https://apis.io/apis/flashalpha/flashalpha-user-info-api/) — The User Info API from Flashalpha, for user info.
 
 ### Published properties
 
@@ -85,6 +131,23 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Flashalpha Agentic Access](https://apis.io/agentic-access/flashalpha/flashalpha-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AdvancedVolatilityResponse](https://apis.io/schemas/flashalpha/flashalpha-advanced-volatility-response/)
+- [StockSummaryResponse](https://apis.io/schemas/flashalpha/flashalpha-stock-summary-response/)
+- [VolatilityForecastResponse](https://apis.io/schemas/flashalpha/flashalpha-volatility-forecast-response/)
+- [VolatilityResponse](https://apis.io/schemas/flashalpha/flashalpha-volatility-response/)
+- [VrpResponse](https://apis.io/schemas/flashalpha/flashalpha-vrp-response/)
+- [ZeroDteResponse](https://apis.io/schemas/flashalpha/flashalpha-zero-dte-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Flashalpha Context](https://apis.io/jsonld/flashalpha/flashalpha-context/)
 
 #### Governance rules (1)
 
@@ -117,31 +180,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://flashalpha.com/status)
 - [Changelog](https://flashalpha.com/docs/changelog)
 - [Blog](https://flashalpha.com/articles/)
+- [Security](https://flashalpha.com/security)
 - [Terms of service](https://flashalpha.com/terms)
 - [Privacy policy](https://flashalpha.com/privacy)
 - [GitHub](https://github.com/FlashAlpha-lab)
 
 ## API Evangelist rating
 
-**Kin Score 36.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 36.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 68.3 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 21.1 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 54.8 |
-| Access clarity | 63.2 |
+| Access clarity | 66.0 |
 
-**Agent readiness 16.9** — agent-aware
+**Agent readiness 25.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
@@ -157,8 +221,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/flashalpha/](https://apis.io/providers/flashalpha/).
 
