@@ -1,4 +1,4 @@
-# Flashalpha
+# FlashAlpha
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ Flashalpha provides a comprehensive Options Analytics platform that delivers rea
 
 **Areas:** Finance · Options · Analytics · Options Analytics · API · Greeks · Gamma Exposure · Volatility Surfaces · CME Futures · Quantitative Research · Institutional Trading
 
-## Flashalpha on APIs.io
+## FlashAlpha on APIs.io
 
-Everything profiled for Flashalpha is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/flashalpha/](https://apis.io/providers/flashalpha/)** — or go straight to one of the APIs or properties below.
+Everything profiled for FlashAlpha is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/flashalpha/](https://apis.io/providers/flashalpha/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (47)
 
@@ -120,7 +120,7 @@ Everything profiled for Flashalpha is published on APIs.io rather than in this r
 - [Flashalpha Watchlists API](https://apis.io/apis/flashalpha/flashalpha-watchlists-api/) — The Watchlists API from Flashalpha, for watchlists.
 - [Flashalpha Winback API](https://apis.io/apis/flashalpha/flashalpha-winback-api/) — The Winback API from Flashalpha, for winback.
 - [Flashalpha Zero-DTE Flow API](https://apis.io/apis/flashalpha/flashalpha-zero-dte-flow-api/) — Intraday views of today's 0DTE positioning, hedge flow and per-strike flow.
-- [Flashalpha User Info API](https://apis.io/apis/flashalpha/flashalpha-user-info-api/) — The User Info API from Flashalpha, for user info.
+- [FlashAlpha User Info API](https://apis.io/apis/flashalpha/flashalpha-user-info-api/) — The User Info API from FlashAlpha, for user info.
 
 ### Published properties
 
@@ -130,18 +130,38 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Flashalpha Agentic Access](https://apis.io/agentic-access/flashalpha/flashalpha-agentic-access/)
+- [FlashAlpha Agentic Access](https://apis.io/agentic-access/flashalpha/flashalpha-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (108)
 
 The data models the API reads and writes.
 
+- [ActiveSymbolsResponse](https://apis.io/schemas/flashalpha/flashalpha-active-symbols-response/)
+- [AddFilterRequest](https://apis.io/schemas/flashalpha/flashalpha-add-filter-request/)
+- [AddPageStateModel](https://apis.io/schemas/flashalpha/flashalpha-add-page-state-model/)
+- [AddStocksModel](https://apis.io/schemas/flashalpha/flashalpha-add-stocks-model/)
+- [AddWatchlistSymbolRequest](https://apis.io/schemas/flashalpha/flashalpha-add-watchlist-symbol-request/)
 - [AdvancedVolatilityResponse](https://apis.io/schemas/flashalpha/flashalpha-advanced-volatility-response/)
-- [StockSummaryResponse](https://apis.io/schemas/flashalpha/flashalpha-stock-summary-response/)
-- [VolatilityForecastResponse](https://apis.io/schemas/flashalpha/flashalpha-volatility-forecast-response/)
-- [VolatilityResponse](https://apis.io/schemas/flashalpha/flashalpha-volatility-response/)
-- [VrpResponse](https://apis.io/schemas/flashalpha/flashalpha-vrp-response/)
-- [ZeroDteResponse](https://apis.io/schemas/flashalpha/flashalpha-zero-dte-response/)
+- [BillingModel](https://apis.io/schemas/flashalpha/flashalpha-billing-model/)
+- [BsmGreeksResponse](https://apis.io/schemas/flashalpha/flashalpha-bsm-greeks-response/)
+- [BulkOutreachRequest](https://apis.io/schemas/flashalpha/flashalpha-bulk-outreach-request/)
+- [CancelSubscriptionRequest](https://apis.io/schemas/flashalpha/flashalpha-cancel-subscription-request/)
+- [ClickRequest](https://apis.io/schemas/flashalpha/flashalpha-click-request/)
+- [ClosePositionRequest](https://apis.io/schemas/flashalpha/flashalpha-close-position-request/)
+- [CommercialInterestDTO](https://apis.io/schemas/flashalpha/flashalpha-commercial-interest-dto/)
+- [CommercialInviteRequest](https://apis.io/schemas/flashalpha/flashalpha-commercial-invite-request/)
+- [Contact](https://apis.io/schemas/flashalpha/flashalpha-contact/)
+- [ContactFormDTO](https://apis.io/schemas/flashalpha/flashalpha-contact-form-dto/)
+- [CreateCheckoutObject](https://apis.io/schemas/flashalpha/flashalpha-create-checkout-object/)
+- [CreateColumnSetRequest](https://apis.io/schemas/flashalpha/flashalpha-create-column-set-request/)
+- [CreateDashboardViewRequest](https://apis.io/schemas/flashalpha/flashalpha-create-dashboard-view-request/)
+- [CreatePortfolioRequest](https://apis.io/schemas/flashalpha/flashalpha-create-portfolio-request/)
+- [CreatePositionRequest](https://apis.io/schemas/flashalpha/flashalpha-create-position-request/)
+- [CreateScreenerRequest](https://apis.io/schemas/flashalpha/flashalpha-create-screener-request/)
+- [CreateWatchlistRequest](https://apis.io/schemas/flashalpha/flashalpha-create-watchlist-request/)
+- [DcrRequest](https://apis.io/schemas/flashalpha/flashalpha-dcr-request/)
+- [DealerPremiumResponse](https://apis.io/schemas/flashalpha/flashalpha-dealer-premium-response/)
+- …and 83 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -153,20 +173,20 @@ Linked-data contexts for the provider's vocabulary.
 
 Spectral rulesets for the provider's contracts.
 
-- [Flashalpha API Rules](https://apis.io/rules/flashalpha/flashalpha-rules/)
+- [FlashAlpha API Rules](https://apis.io/rules/flashalpha/flashalpha-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Flashalpha Authentication](https://apis.io/security/flashalpha/flashalpha-authentication/)
-- [Flashalpha Domain Security](https://apis.io/security/flashalpha/flashalpha-domain-security/)
+- [FlashAlpha Authentication](https://apis.io/security/flashalpha/flashalpha-authentication/)
+- [FlashAlpha Domain Security](https://apis.io/security/flashalpha/flashalpha-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Flashalpha Plans Pricing](https://apis.io/plans/flashalpha/flashalpha-plans-pricing/)
+- [FlashAlpha Plans Pricing](https://apis.io/plans/flashalpha/flashalpha-plans-pricing/)
 
 ## Where to find this API
 
@@ -237,7 +257,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Flashalpha: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for FlashAlpha: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
